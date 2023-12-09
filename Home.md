@@ -1,4 +1,4 @@
 Welcome to the hybot-wiki wiki!
 
-### Pages:
+**Pages:**
 * [Comandos HyBot](https://github.com/magentapt/hybot-wiki/wiki/Comandos-HyBot)
