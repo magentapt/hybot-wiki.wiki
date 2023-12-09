@@ -1,5 +1,3 @@
-# Comandos HyBot
-
 > [!NOTE]
 > O HyBot ainda está em fase de desenvolvimento, portanto, os comandos podem apresentar falhas.
 
