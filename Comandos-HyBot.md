@@ -8,10 +8,10 @@
 
 ### Comandos de diversão
 - `,myhomie`: exibe um gif
-- ~`,chad`~: _futuramente_
-- ~`,cat`~: _futuramente_
-- ~`,dog`~: _futuramente_
-- ~`,capy`~: _futuramente_
+- `,chad`: exibe um gif
+- `,cat`: exibe um gif
+- `,dog`: exibe um gif
+- `,capy`: exibe um gif
 - `,quote [frase] <@user>`
 - `,say [texto]`: simplesmente exibe o que escreves
 - `,kill <@user>`: "matas" o user mencionado 
