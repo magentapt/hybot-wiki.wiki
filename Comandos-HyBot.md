@@ -1,5 +1,5 @@
 > [!NOTE]
-> O HyBot ainda está em fase de desenvolvimento, portanto, os comandos podem apresentar falhas.
+> O HyBot ainda está em fase de desenvolvimento, portanto, o bot pode apresentar falhas.
 
 ### Comandos informativos
 - `,server`: exibe as informações do servidor atual
