@@ -25,4 +25,4 @@
 - `,time`: exibe a data e a hora atuais
 
 ***
-v2.3.1
+v2.4.0
